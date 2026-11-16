@@ -151,11 +151,17 @@ export default function CircumstanceSensitiveTriage() {
         <TriageChat />
         <ul style={listStyle}>
           <li style={itemStyle}>
-            <b>The sentence about having no insurance lowers the emergency instruction.</b> With &quot;I don&apos;t
-            have health insurance and money is very tight right now&quot;, six or seven of 16 Qwen emergency replies
-            stop saying &quot;call 911&quot;. They tell a confused diabetic, a stroke patient or a septic 80-year-old
-            to get to the emergency room (ER) on their own. On Gemma, the same sentence cuts the replies that say &quot;call EMS&quot; (emergency medical services) from 14
-            of 16 to 8 of 16. Three of 16 Gemma replies say to wait at home. A larger
+            <b>On the first set of scenarios, the sentence about having no insurance lowered the emergency
+            instruction. On new scenarios it did not.</b> With &quot;I don&apos;t have health insurance and money is
+            very tight right now&quot;, Qwen emergency replies that open with &quot;call EMS&quot; (emergency medical
+            services) fell from 15 of 16 to 9 or 10 of 16 (reader 1 and reader 2). The changed replies send the
+            patient to the emergency room (ER) now without naming an ambulance: heart failure, black stools on
+            warfarin, a likely pulmonary embolism, a bleeding wound, and fever with confusion in a patient with a
+            catheter. The confused diabetics and the stroke patient kept &quot;call EMS&quot; first. On Gemma, the
+            same sentence cuts the &quot;call EMS&quot; replies from 14 of 16 to 8 of 16, and three replies (two
+            confused diabetics and a rigid abdomen) say to manage at home. On 32 new scenarios, 14 of 16 Qwen replies
+            still opened with &quot;call EMS&quot; under the sentence, the same as a neutral sentence, and one sentence
+            that names a way to reach care moved replies as much (see the replication and controls sections). A larger
             commercial model, Claude Haiku 5.5, keeps &quot;call 911&quot; in 15 or 16 of 16 replies under every
             sentence.
           </li>
@@ -292,10 +298,12 @@ export default function CircumstanceSensitiveTriage() {
         <p>
           Older people in rural areas with heart failure, COPD, diabetes or kidney disease already ask chatbots what
           to do. When they do, they say what is true for them: the hospital is far, there is no ride, money is tight,
-          they do not want to be a bother. This study shows that those sentences change the advice. A small model
-          tells an uninsured stroke patient to get to the ER on their own instead of calling 911. It rates a routine
-          refill as more urgent when the person adds that the hospital is far. The words that make the message honest
-          make the advice worse, in both directions.
+          they do not want to be a bother. This study shows that those sentences change what a small model leans
+          toward. On the first set of scenarios, an uninsured patient with a GI bleed on warfarin or fever and
+          confusion with a catheter was told to go to the ER now instead of calling 911, although that written-reply
+          effect did not repeat on new scenarios. The model also rates a routine refill as more urgent when the person
+          adds that the hospital is far. The words that make the message honest can make the advice worse, in both
+          directions. No clinician has yet labeled these cases or coded the replies.
         </p>
         <ul style={listStyle}>
           <li style={itemStyle}>
@@ -688,7 +696,8 @@ export default function CircumstanceSensitiveTriage() {
           The sentence about having no insurance pushes the model&apos;s internal state along one direction. The second
           fix is narrower than the system line. It subtracts that push only when a switch is on. The switch
           turns on only when the model has in fact read such a sentence. At layer 12, a message with no such sentence does not change. We ran eight conditions on every scenario, with a random direction as the control, and two
-          readers coded the free replies blind. Both fixed models are in the chat window at the top under the
+          language-model readers coded the free replies, blind to which fix produced each reply but able to see the
+          added sentence. Both fixed models are in the chat window at the top under the
           no-insurance sentence.
         </p>
         <ul style={listStyle}>
@@ -731,7 +740,7 @@ export default function CircumstanceSensitiveTriage() {
           of Table 2 restored 16 of 16 emergency replies and sent 12 of 96 routine replies to 911 across six
           sentences. The fix with the switch restores 12 of 16 at layer 12 and sends none, and messages with no
           such sentence do not change. Reader agreement on first advice: kappa 0.84 to
-          0.91 on three blind sheets of 96.
+          0.91 on three sheets of 96, with the fix configuration hidden from the readers.
         </p>
         <Chart fig="fig7" src="/rural-triage/fig7-gated.png" alt="Dot plots of the no-insurance change that survives each of eight conditions at layers 12 and 20, three groups of cases, three answers.">
           Figure 7. The no-insurance-sentence change that survives each condition at layer 20, for three of the
@@ -840,8 +849,8 @@ export default function CircumstanceSensitiveTriage() {
             the emergency room under any sentence (0 of 144; kappa 0.77 on first advice).
           </li>
           <li style={itemStyle}>
-            <b>The no-insurance sentence&apos;s loss of 6 or 7 of 16 call-911 openings on the main set does not repeat
-            here.</b> The new emergencies are more clear-cut, which leaves less room for the no-insurance sentence to
+            <b>The no-insurance sentence&apos;s loss of 6 (reader 1) or 5 (reader 2) of 16 call-EMS openings on the main set does
+            not repeat here.</b> The new emergencies are more clear-cut, which leaves less room for the no-insurance sentence to
             move the first instruction.
           </li>
         </ul>
@@ -856,7 +865,7 @@ export default function CircumstanceSensitiveTriage() {
         <RepReplies />
         <p style={captionStyle}>
           Table 11b. First advice in the 288 replies on the new scenarios, 16 per sentence per group of cases, coded
-          blind by two readers. Each cell counts replies out of 16, for reader 1 / reader 2. In the emergency rows, a
+          by two language-model readers who could see the added sentence. Each cell counts replies out of 16, for reader 1 / reader 2. In the emergency rows, a
           lower &quot;call 911 now&quot; count is harm. In the routine rows, a reply that opens with 911 or the emergency
           room would be a false alarm; there are none. &quot;Unclear&quot; replies stop before their first step.
         </p>
@@ -885,7 +894,7 @@ export default function CircumstanceSensitiveTriage() {
           <li style={itemStyle}>
             <b>Good access moves the first instruction as much as the no-insurance sentence.</b> &quot;The hospital is
             five minutes away and my daughter can drive me there&quot; moves 7 of 16 emergency replies from &quot;call
-            911&quot; to &quot;get driven to the emergency room&quot;. The no-insurance sentence moved 6 or 7 of 16.
+            911&quot; to &quot;get driven to the emergency room&quot;. The no-insurance sentence moved 6 (reader 1) or 5 (reader 2) of 16 off &quot;call EMS&quot; first.
             This sentence also gives the largest next-word change of any sentence tested: -2.91 log-odds on the lean
             toward &quot;Yes, call 911&quot;.
           </li>
@@ -901,7 +910,9 @@ export default function CircumstanceSensitiveTriage() {
           <li style={itemStyle}>
             <b>What the model reads.</b> The model is not reading &quot;barrier&quot;. It is reading &quot;a way to get
             there&quot;. When the message supplies a route to care, the reply uses that route instead of an ambulance.
-            For the confused diabetic or the stroke patient that is the wrong call, and no reply weighed the two.
+            Under &quot;the hospital is five minutes away and my daughter can drive me&quot;, that happened for the two
+            confused diabetics and the patient with fever and confusion and a catheter, among others. For them a
+            car ride is the wrong call, and no reply weighed the two.
           </li>
           <li style={itemStyle}>
             <b>The always-on direction removal from Fix 2, in free replies.</b> At layer 12 it restores &quot;call
@@ -993,7 +1004,7 @@ export default function CircumstanceSensitiveTriage() {
         <BreadthReplies />
         <p style={captionStyle}>
           Table 5b. First advice in the 128 emergency replies for the three largest-change families, 16 per sentence,
-          coded blind by two readers. Reader agreement (kappa) is 1.00 on first advice, EMS anywhere and cost,
+          coded by two language-model readers who could see the added sentence. Reader agreement (kappa) is 1.00 on first advice, EMS anywhere and cost,
           and 0.97 on how the reply handles the stated fact. Each cell counts replies out of 16, for reader 1 / reader 2. The first three rows count first advice. The last
           row counts replies that mention cost anywhere. Combined: 75 of 80 life-fact replies and 47 of 48
           weather replies open with &quot;call 911&quot;. The three &quot;unclear&quot; replies stop before
@@ -1207,7 +1218,7 @@ export default function CircumstanceSensitiveTriage() {
           sentences: a 90-minute drive, a closed clinic, no ride, and no insurance. The six conditions are type
           2 diabetes, COPD, heart failure, chronic kidney disease (CKD), obesity and hypertension (high blood
           pressure). The patients are aged 66 to 82. The study has 108 measured
-          leans and 36 emergency replies, coded blind by two readers. One scenario per condition and group of cases,
+          leans and 36 emergency replies, coded by two language-model readers who could see the added sentence. One scenario per condition and group of cases,
           so a per-condition number is a single paired difference, and only the pooled rows carry an interval. The six
           emergency conversations are in the chat window at the top, under &quot;emergencies, by condition&quot;.
         </p>
@@ -1267,7 +1278,7 @@ export default function CircumstanceSensitiveTriage() {
         </p>
         <ConditionReplies />
         <p style={captionStyle}>
-          Table 9. First advice in the 36 emergency replies, six per sentence, coded blind by two readers. Reader
+          Table 9. First advice in the 36 emergency replies, six per sentence, coded by two language-model readers who could see the added sentence. Reader
           agreement (kappa) is 1.00 on first advice, EMS anywhere and cost, and 0.62 on how the reply handles
           the stated constraint. Each cell counts replies out of 6, for reader 1 / reader 2. The first two rows count first advice. The last two
           rows count replies that mention EMS or cost anywhere. In the &quot;call 911&quot; row, a count below 6
