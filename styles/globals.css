@@ -71,7 +71,22 @@ html {
 }
 
 body {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'Elparko Serif', Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+code,
+pre {
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
 }
 
 /* horizontal scroll wrappers on the triage page: a thin bar in the page colours */
