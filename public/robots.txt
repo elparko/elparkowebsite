@@ -1,0 +1,4 @@
+# https://www.elparko.com
+# Summary and contact instructions for AI agents: https://www.elparko.com/llms.txt
+User-agent: *
+Allow: /
