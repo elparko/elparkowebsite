@@ -1,6 +1,6 @@
 import WritingLayout from '../components/WritingLayout';
 
-export default function RuralChronicCareIsTheRealTest() {
+export default function TheRealTestForHealthcareAi() {
   return (
     <WritingLayout>
       <p style={{marginBottom: '20px'}}>
