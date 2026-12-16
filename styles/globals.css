@@ -6,9 +6,9 @@
   --bg: #faf8f3;
   --fg: #1a1917;
   --accent: #244c3c;
-  --muted: color-mix(in srgb, var(--fg) 60%, transparent);
-  --faint: color-mix(in srgb, var(--fg) 42%, transparent);
-  --line: color-mix(in srgb, var(--fg) 13%, transparent);
+  --muted: color-mix(in srgb, var(--fg) 76%, transparent);
+  --faint: color-mix(in srgb, var(--fg) 62%, transparent);
+  --line: color-mix(in srgb, var(--fg) 14%, transparent);
   --soft: #f2efe7;
   --raised: #f2efe7;
   --shadow: rgba(26, 25, 23, 0.18);
@@ -23,6 +23,8 @@
     --bg: #151412;
     --fg: #ebe7dc;
     --accent: #9ec5b2;
+    --muted: color-mix(in srgb, var(--fg) 68%, transparent);
+    --faint: color-mix(in srgb, var(--fg) 48%, transparent);
     --soft: #1f1e1a;
     --raised: #1f1e1a;
     --shadow: rgba(0, 0, 0, 0.55);
@@ -37,6 +39,8 @@
   --bg: #151412;
   --fg: #ebe7dc;
   --accent: #9ec5b2;
+  --muted: color-mix(in srgb, var(--fg) 68%, transparent);
+  --faint: color-mix(in srgb, var(--fg) 48%, transparent);
   --soft: #1f1e1a;
   --raised: #1f1e1a;
   --shadow: rgba(0, 0, 0, 0.55);
