@@ -115,7 +115,7 @@ function Layout({ slug, page, children }) {
         </ul>
       </nav>
 
-      <section style={{padding: '4rem 2rem', maxWidth: '800px', margin: '0 auto'}}>
+      <section style={{padding: '4rem 2rem', maxWidth: '680px', margin: '0 auto'}}>
         <h1 className={styles.sectionTitle} style={{textAlign: 'center'}}>{page.title}</h1>
         <p className={styles.pageMeta}>
           {AREAS[page.area]}

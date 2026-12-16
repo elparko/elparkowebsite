@@ -37,3 +37,21 @@
   font-style: normal;
   font-display: swap;
 }
+
+@font-face {
+  font-family: 'Elparko Serif';
+  src: url('/fonts/ElparkoSerif-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Metric-matched fallback to prevent layout shift while Elparko Serif loads. */
+@font-face {
+  font-family: 'Elparko Serif Fallback';
+  src: local('Georgia');
+  size-adjust: 109%;
+  ascent-override: 96%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}

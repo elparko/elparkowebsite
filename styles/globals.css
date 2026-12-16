@@ -80,10 +80,14 @@ html {
 }
 
 body {
-  font-family: 'Elparko Serif', Georgia, serif;
+  font-family: 'Elparko Serif', 'Elparko Serif Fallback', Georgia, serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
+}
+
+table {
+  font-variant-numeric: tabular-nums;
 }
 
 button,
