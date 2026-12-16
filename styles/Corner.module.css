@@ -46,12 +46,13 @@
 
 .toggle:hover,
 .top:hover {
-  border-color: var(--fg);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .toggle:focus-visible,
 .top:focus-visible {
-  outline: 2px solid var(--fg);
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 

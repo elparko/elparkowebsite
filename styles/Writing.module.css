@@ -183,7 +183,7 @@
 }
 
 .pageList a {
-  color: var(--fg);
+  color: var(--accent);
   font-weight: bold;
 }
 
@@ -223,16 +223,16 @@
 
 .content a,
 .pageMeta a {
-  color: var(--fg);
+  color: var(--accent);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
-  text-decoration-color: color-mix(in srgb, var(--fg) 35%, transparent);
+  text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent);
 }
 
 .content a:hover,
 .pageMeta a:hover {
-  text-decoration-color: var(--fg);
+  text-decoration-color: var(--accent);
 }
 
 .content a[href^="http"]::after {

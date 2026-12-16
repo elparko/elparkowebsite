@@ -34,7 +34,7 @@
 }
 
 .form:focus-within {
-  outline: 2px solid var(--fg);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 
@@ -65,7 +65,7 @@
   height: 2.4rem;
   border-radius: 50%;
   border: 0;
-  background: var(--fg);
+  background: var(--accent);
   color: var(--bg);
   font: inherit;
   font-size: 1.05rem;
@@ -118,7 +118,7 @@
 
 .clear {
   font: inherit;
-  color: var(--fg);
+  color: var(--accent);
   background: none;
   border: 0;
   padding: 0;
@@ -204,11 +204,12 @@
 }
 
 .suggest button:hover {
-  border-color: var(--fg);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .suggest button:focus-visible {
-  outline: 2px solid var(--fg);
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
@@ -244,7 +245,7 @@
 }
 
 .items a {
-  color: inherit;
+  color: var(--accent);
   font-weight: bold;
   text-decoration: none;
   width: fit-content;

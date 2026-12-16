@@ -3,14 +3,15 @@
 /* Site colors. Every page and chart reads these, so dark mode is one switch.
    For in-between shades, use color-mix(in srgb, var(--fg) 40%, transparent) rather than a fixed rgba. */
 :root {
-  --bg: #f5f5dc;
-  --fg: #000000;
-  --muted: color-mix(in srgb, var(--fg) 62%, transparent);
-  --faint: color-mix(in srgb, var(--fg) 40%, transparent);
-  --line: color-mix(in srgb, var(--fg) 16%, transparent);
-  --soft: color-mix(in srgb, var(--fg) 5%, transparent);
-  --raised: #ecebcf;
-  --shadow: rgba(0, 0, 0, 0.3);
+  --bg: #faf8f3;
+  --fg: #1a1917;
+  --accent: #244c3c;
+  --muted: color-mix(in srgb, var(--fg) 60%, transparent);
+  --faint: color-mix(in srgb, var(--fg) 42%, transparent);
+  --line: color-mix(in srgb, var(--fg) 13%, transparent);
+  --soft: #f2efe7;
+  --raised: #f2efe7;
+  --shadow: rgba(26, 25, 23, 0.18);
   --strip-bg: var(--fg);
   --strip-fg: var(--bg);
   --strip-line: transparent;
@@ -19,10 +20,12 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #141412;
-    --fg: #ebe8d0;
-    --raised: #201f1b;
-    --shadow: rgba(0, 0, 0, 0.6);
+    --bg: #151412;
+    --fg: #ebe7dc;
+    --accent: #9ec5b2;
+    --soft: #1f1e1a;
+    --raised: #1f1e1a;
+    --shadow: rgba(0, 0, 0, 0.55);
     --strip-bg: var(--raised);
     --strip-fg: var(--fg);
     --strip-line: var(--line);
@@ -31,14 +34,20 @@
 }
 
 :root[data-theme="dark"] {
-  --bg: #141412;
-  --fg: #ebe8d0;
-  --raised: #201f1b;
-  --shadow: rgba(0, 0, 0, 0.6);
+  --bg: #151412;
+  --fg: #ebe7dc;
+  --accent: #9ec5b2;
+  --soft: #1f1e1a;
+  --raised: #1f1e1a;
+  --shadow: rgba(0, 0, 0, 0.55);
   --strip-bg: var(--raised);
   --strip-fg: var(--fg);
   --strip-line: var(--line);
   color-scheme: dark;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
 }
 
 /* Pages with the fixed footer strip lift the corner buttons above it. */

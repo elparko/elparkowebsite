@@ -11,7 +11,7 @@ const codeBlockStyle = {
   lineHeight: '1.5',
   margin: '12px 0 20px',
   padding: '10px 12px',
-  backgroundColor: 'light-dark(#f4f4f4, #201f1b)',
+  backgroundColor: 'var(--raised)',
   borderRadius: '4px',
 };
 const headingStyle = { marginTop: '1.8em', marginBottom: '0.5em' };

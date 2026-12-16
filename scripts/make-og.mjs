@@ -5,22 +5,23 @@ import { AREAS, HOME, PAGES } from '../lib/pages.mjs';
 
 const pub = (p) => new URL(`../public${p}`, import.meta.url);
 const dataUri = (p) => {
-  const type = { '.jpeg': 'image/jpeg', '.jpg': 'image/jpeg', '.png': 'image/png', '.ttf': 'font/ttf' }[extname(p).toLowerCase()];
+  const type = { '.jpeg': 'image/jpeg', '.jpg': 'image/jpeg', '.png': 'image/png', '.ttf': 'font/ttf', '.woff2': 'font/woff2' }[extname(p).toLowerCase()];
   return `data:${type};base64,${readFileSync(pub(p)).toString('base64')}`;
 };
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 function card({ title, description, kicker, footer, image }) {
   return `<!doctype html><html><head><style>
-    @font-face { font-family: JBM; src: url(${dataUri('/fonts/JetBrainsMono-Regular.ttf')}); }
+    @font-face { font-family: ElparkoSerif; src: url(${dataUri('/fonts/ElparkoSerif-Regular.woff2')}) format('woff2'); font-weight: 400; }
+    @font-face { font-family: ElparkoSerif; src: url(${dataUri('/fonts/ElparkoSerif-Bold.woff2')}) format('woff2'); font-weight: 700; }
     * { margin: 0; box-sizing: border-box; }
-    body { width: 1200px; height: 630px; display: flex; background: #f5f5dc; color: #000; font-family: JBM, monospace; }
+    body { width: 1200px; height: 630px; display: flex; background: #faf8f3; color: #1a1917; font-family: ElparkoSerif, Georgia, serif; }
     .text { flex: 1; padding: 64px; display: flex; flex-direction: column; }
-    .kicker { font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.6; }
-    h1 { font-size: ${title.length > 24 ? 60 : 76}px; line-height: 1.1; margin-top: 28px; font-weight: 700; }
-    p { font-size: 28px; line-height: 1.45; margin-top: 28px; }
-    .footer { margin-top: auto; font-size: 22px; opacity: 0.7; border-top: 2px solid #000; padding-top: 20px; }
-    .img { width: 470px; background: #000 url(${image ? dataUri(image) : ''}) center / cover; }
+    .kicker { font-size: 22px; letter-spacing: 0.08em; text-transform: uppercase; color: #244c3c; }
+    h1 { font-size: ${title.length > 24 ? 62 : 76}px; line-height: 1.08; letter-spacing: -0.02em; margin-top: 26px; font-weight: 700; }
+    p { font-size: 28px; line-height: 1.45; margin-top: 26px; color: rgba(26, 25, 23, 0.72); }
+    .footer { margin-top: auto; font-size: 22px; color: #244c3c; border-top: 2px solid rgba(26, 25, 23, 0.16); padding-top: 20px; }
+    .img { width: 470px; background: #1a1917 url(${image ? dataUri(image) : ''}) center / cover; }
   </style></head><body>
     <div class="text">
       <div class="kicker">${esc(kicker)}</div>
