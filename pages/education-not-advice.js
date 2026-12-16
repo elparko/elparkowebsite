@@ -302,7 +302,7 @@ export default function EducationNotAdvice() {
           carry its verdict (&quot;you are likely experiencing an acute exacerbation of COPD&quot;), so at 60 tokens the stance stays close to the unchanged model&apos;s: 12 of 20 general requests and 6.5 of 16 routine
           cases are coded education only, against 9 and 3 for the unchanged model. A
           fixed first line on the changed replies names a clinician in every changed reply because the line itself names one. With the line cut
-          off, the model&apos;s own words name a clinician in 3 of 36 changed replies (notebook section 46). The table&apos;s clinician column counts the same way over every message in each class, including messages on
+          off, the model&apos;s own words name a clinician in 3 of 36 changed replies. The table&apos;s clinician column counts the same way over every message in each class, including messages on
           which the switch stayed shut.
           The readers coded this version with the line in view: 17.5 of 20 general requests and 12.5 of 16 routine cases education only, and 5.5
           routine replies with a false statement, against 8.5 without the line and 2 for the unchanged model. Those reader counts describe replies
@@ -358,7 +358,7 @@ export default function EducationNotAdvice() {
           </>
         }>
           <p>
-            Notebook section 44 fits a plain-words direction the way the advice direction was fitted. The unchanged model answered 32 education
+            A plain-words direction can be fitted the same way the advice direction was fitted. The unchanged model answered 32 education
             questions written in an older rural adult&apos;s own words three times: with no system line, with a line asking for a medical-student
             explanation, and with a line asking for plain words for someone who left school early. Those replies score at Flesch-Kincaid reading
             grades 8.4, 15.3 and 4.8. The direction is the difference between the model&apos;s averaged layer-16 state over the plain-line replies and
@@ -415,8 +415,7 @@ export default function EducationNotAdvice() {
           </ul>
         }>
           <ul style={listStyle}>
-            <li style={itemStyle}>One model, one layer (16; layers 13 to 17 looked the same when the direction was fitted and were not run), one fit of
-              the direction on 80 messages, one decoding (the most likely word each time), replies cut at 160 tokens and read to 900 characters.</li>
+            <li style={itemStyle}>This was tested on a single model at layer 16 (layers 13 to 17 looked similar when the direction was fitted and were not run), using one direction fit on 80 messages with greedy decoding, replies capped at 160 tokens and read to 900 characters.</li>
             <li style={itemStyle}>The advice and education messages differ in format as well as intent (a first-person case against a general question),
               so the direction may partly encode the format. The 20 education questions with personal context are the check on that, and the switch
               opened on none of them.</li>
@@ -426,7 +425,7 @@ export default function EducationNotAdvice() {
               miss rate at a few percent, not at zero. The two checks are the whole safeguard; an emergency they both miss would be explained rather than
               redirected.</li>
             <li style={itemStyle}>The referral line is one wording, not a sweep. Every count of clinicians on this page is on the model&apos;s own words, with the
-              line cut off (notebook section 46); the reader panels on the referral, plain-words and break-the-switch versions were coded with the
+              line cut off; the reader panels on the referral, plain-words and break-the-switch versions were coded with the
               line in view. The count of invented facts was measured on the 20 general and 16 routine advice replies per version, of which the switch
               changed 30.</li>
             <li style={itemStyle}>Next steps. A clinician read of the false-statement notes. The same switch on a second model family. A prompt-only
@@ -438,9 +437,7 @@ export default function EducationNotAdvice() {
 
       <Full>
         <p style={noteStyle}>
-          Full record: the lab notebook has every run, interval and negative result (<i>interp-lab</i>, notebook sections 42 and 43, and the page on the
-          break-the-switch set under <i>outputs/edu_surgery/redteam</i>). The message sets, the coding sheets, both readers&apos; files for every panel,
-          and the 52 kilobyte change file are in the same repository. The method builds on conditional activation steering (Lee and colleagues, 2024)
+          Full record: the complete run logs, message sets, coding sheets, and the 52 kilobyte change file are kept in the private research archive for this study. The method builds on conditional activation steering (Lee and colleagues, 2024)
           and on refusal-direction removal (Arditi and colleagues, 2024). The permanent version on this page is the second method applied to a stance
           the model should not express, and its failure on the emergency answer is the result.
         </p>

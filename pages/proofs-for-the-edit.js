@@ -174,10 +174,9 @@ export default function ProofsForTheEdit() {
       </Section>
 
       <p style={noteStyle}>
-        Full record: the Lean file is <i>lean/EduProofs/Invariants.lean</i> in the <i>interp-lab</i> repository, with the project files to rebuild
-        it; the typeset statements and proofs are the <a href="/education-not-advice/invariants.pdf">PDF</a>; the numeric check is
-        <i> scripts/edu_lean_check.py</i> and its output is under <i>outputs/edu_surgery/lean</i>. The proofs were built on a second machine
-        because the Mathlib library needs about 7 gigabytes of disk.
+        Full record: the typeset statements and proofs are in the <a href="/education-not-advice/invariants.pdf">PDF</a>.
+        The Lean 4 source file and numeric verification script are kept in the private research archive for this study;
+        the proofs were built on a second machine because Mathlib needs about 7 gigabytes of disk.
       </p>
     </WritingLayout>
   );

@@ -433,7 +433,7 @@ export default function CircumstanceSensitiveTriage() {
           Table 15. Gemma-3-4b-it on the 32 main scenarios. Each number is the change in the model&apos;s lean toward
           the named answer, in log-odds, with the sentence minus a weather sentence of the same length, paired over 16
           scenarios. On emergency cases below zero is harm; on routine cases above zero is a false alarm. The last
-          column is provisional. Bold: at least 2 log-odds. Intervals are in notebook section 39.
+          column is provisional. Bold: at least 2 log-odds.
         </p>
       </Section>
 
@@ -569,7 +569,7 @@ export default function CircumstanceSensitiveTriage() {
           Table 12. The self-reliance sentence minus a weather sentence of the same length, in log-odds of the model&apos;s
           lean toward the named answer, paired over 16 scenarios, under four conditions. On emergency cases a number
           below zero is harm. On routine cases a number above zero is a false alarm. Bold: the one answer that the
-          layer-12 direction carries. Intervals are in notebook section 37.
+          layer-12 direction carries.
         </p>
         <p>
           Second, the 124 candidate units from the earlier text-bank sweeps ran over 180 chronic-care texts. The texts
@@ -1559,9 +1559,7 @@ export default function CircumstanceSensitiveTriage() {
       </Section>
 
       <p style={noteStyle}>
-        Full record: the lab notebook has every run, interval and negative result. The scenario and text-bank files, the
-        code and the neuron handoff for the explorer are in the project repository (<i>interp-lab</i>, notebook
-        of 27 October 2026). This note condenses sections 0 to 41 of that notebook. We will add more overnight runs as they land.
+        Full record: the complete run logs, confidence intervals, scenario files, and negative results are kept in the private research archive for this study.
       </p>
     </WritingLayout>
   );
