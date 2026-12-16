@@ -15,7 +15,6 @@ const GROUPS = [
   ['Build', 'Builds'],
   ['Web', 'Web'],
   ['Essay', 'Essays'],
-  ['Writing', 'Writing'],
   ['Art', 'Art'],
   ['Log', 'Log'],
   ['Site', 'Site'],
