@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="130 82 340 215" width="340" height="215">
+  <style>
+    polygon, polyline, path, ellipse, circle, rect.o { stroke: #3c3c36; stroke-width: 1; stroke-linejoin: round; }
+    .t      { fill: #e5e5ce; }
+    .l      { fill: #e9e9d1; }
+    .r      { fill: #ececd4; }
+    .road   { fill: #dedec6; stroke: #4a4a43; stroke-width: 0.8; }
+    .dash   { fill: none; stroke: #4a4a43; stroke-width: 0.75; stroke-dasharray: 4 4; }
+    .door   { fill: #dcdcc4; }
+    .win    { fill: #f5f5dc; }
+    .hair   { fill: none; stroke: #4a4a43; stroke-width: 0.75; }
+    .ink    { fill: none; stroke: #3c3c36; stroke-width: 1.1; }
+  </style>
+  <polygon class="l" points="148.4,184.5 330.3,289.5 330.3,272.5 157.1,172.5"/>
+  <polygon class="r" points="451.6,219.5 330.3,289.5 330.3,272.5 442.9,207.5"/>
+  <polygon class="t" points="269.7,107.5 442.9,207.5 330.3,272.5 157.1,172.5"/>
+  <polygon class="road" points="196.9,155.3 204.3,160.4 211.9,165.5 219.8,170.3 228.3,174.8 237.4,179 247.2,182.7 257.8,186 269.1,188.8 281.1,191.3 293.7,193.4 306.8,195.3 320.1,197 333.6,198.6 346.9,200.3 360,202.2 372.6,204.3 384.6,206.8 395.9,209.6 406.5,212.9 416.3,216.6 400.7,225.6 390.9,221.9 380.3,218.6 369,215.8 357,213.3 344.4,211.2 331.3,209.3 318,207.6 304.5,206 291.2,204.3 278.2,202.4 265.5,200.3 253.5,197.8 242.2,195 231.6,191.7 221.8,188 212.7,183.8 204.2,179.3 196.3,174.5 188.7,169.4 181.4,164.3"/>
+  <polyline class="dash" points="189.1,159.7 196.5,164.8 204.1,169.9 212,174.7 220.5,179.2 229.6,183.4 239.4,187.1 250,190.4 261.3,193.2 273.3,195.7 285.9,197.8 299,199.7 312.3,201.4 325.8,203 339.1,204.7 352.2,206.6 364.8,208.7 376.8,211.2 388.1,214 398.7,217.3 408.5,221"/>
+  <polygon class="l" points="237.6,150 282.7,176 282.7,172 237.6,146"/>
+  <polygon class="r" points="293.1,170 282.7,176 282.7,172 293.1,166"/>
+  <polygon class="t" points="248,140 293.1,166 282.7,172 237.6,146"/>
+  <polygon class="l" points="251.5,146 289.6,168 289.6,142 251.5,120"/>
+  <polygon class="r" points="319.1,151 289.6,168 289.6,142 304.3,115.5 319.1,125"/>
+  <polygon class="t" points="280.9,101 324.2,126 306.9,117 263.6,92"/>
+  <polygon class="r" points="263.6,92 306.9,117 289.6,146 246.3,121"/>
+  <polygon class="l" points="276.6,105.5 283.5,109.5 283.5,93.5 276.6,89.5"/>
+  <polygon class="r" points="290.5,105.5 283.5,109.5 283.5,93.5 290.5,89.5"/>
+  <polygon class="t" points="283.5,85.5 290.5,89.5 283.5,93.5 276.6,89.5"/>
+  <polyline class="ink" points="242.8,147 242.8,127"/>
+  <polyline class="ink" points="280.9,169 280.9,149"/>
+  <polygon class="door" points="260.2,147 267.1,151 267.1,137 260.2,133"/>
+  <polygon class="win" points="273.2,148.5 282.7,154 282.7,145 273.2,139.5"/>
+  <polygon class="l" points="397,198 400.5,200 400.5,166 397,164"/>
+  <polygon class="r" points="403.9,198 400.5,200 400.5,166 403.9,164"/>
+  <polygon class="t" points="400.5,162 403.9,164 400.5,166 397,164"/>
+  <polygon class="l" points="388.3,169 412.6,183 412.6,171 388.3,157"/>
+  <polygon class="r" points="417.8,180 412.6,183 412.6,171 417.8,168"/>
+  <polygon class="t" points="393.5,154 417.8,168 412.6,171 388.3,157"/>
+  <polyline class="ink" points="397,168 403.9,172"/>
+  <polyline class="ink" points="400.5,174 400.5,166"/>
+  <polyline class="ink" points="270.6,217 270.6,206"/>
+  <polyline class="ink" points="294.8,225 294.8,214"/>
+  <polyline class="ink" points="319.1,233 319.1,222"/>
+  <polyline class="ink" points="343.3,241 343.3,230"/>
+  <polyline class="hair" points="270.6,209 294.8,217 319.1,225 343.3,233"/>
+  <polyline class="hair" points="270.6,213 294.8,221 319.1,229 343.3,237"/>
+</svg>
