@@ -21,8 +21,8 @@ const GROUPS = [
   ['Site', 'Site'],
 ];
 
-// The four pages shown first, each with its drawing.
-const FEATURED = ['circumstance-sensitive-triage', 'education-not-advice', 'smile-msi', 'pereste-health']
+// The pages shown first, each with its drawing.
+const FEATURED = ['the-ai-doctor-is-the-wrong-goal', 'old-writing', 'circumstance-sensitive-triage', 'education-not-advice', 'smile-msi', 'pereste-health']
   .map((slug) => PAGES.find((p) => p.slug === slug))
   .filter(Boolean);
 
