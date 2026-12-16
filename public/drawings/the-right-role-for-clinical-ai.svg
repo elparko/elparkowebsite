@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="130 80 340 215" width="340" height="215">
+  <style>
+    .bg     { fill: #f0f0d8; }
+    polygon, polyline, path, ellipse, circle, rect.o { stroke: #3c3c36; stroke-width: 1; stroke-linejoin: round; }
+    .t      { fill: #e5e5ce; }
+    .l      { fill: #e9e9d1; }
+    .r      { fill: #ececd4; }
+    .bezel  { fill: #dcdcc4; }
+    .screen { fill: #f2f2da; stroke: #4a4a43; }
+    .hair   { fill: none; stroke: #4a4a43; stroke-width: 0.75; }
+  </style>
+  <polygon class="l" points="148.4,179.5 330.3,284.5 330.3,267.5 157.1,167.5"/>
+  <polygon class="r" points="451.6,214.5 330.3,284.5 330.3,267.5 442.9,202.5"/>
+  <polygon class="t" points="269.7,102.5 442.9,202.5 330.3,267.5 157.1,167.5"/>
+  <polygon class="l" points="216.9,151 263.6,178 263.6,170 216.9,143"/>
+  <polygon class="r" points="303.5,155 263.6,178 263.6,170 303.5,147"/>
+  <polygon class="t" points="256.7,120 303.5,147 263.6,170 216.9,143"/>
+  <polygon class="l" points="248,129 287.9,152 287.9,114 248,91"/>
+  <polygon class="r" points="296.5,147 287.9,152 287.9,114 296.5,109"/>
+  <polygon class="t" points="256.7,86 296.5,109 287.9,114 248,91"/>
+  <polygon class="screen" points="251.5,126 284.4,145 284.4,116 251.5,97"/>
+  <polyline class="hair" points="255,105 279.2,119"/>
+  <polyline class="hair" points="255,111 279.2,125"/>
+  <polyline class="hair" points="255,117 279.2,131"/>
+  <polyline class="hair" points="244.6,135 277.5,154"/>
+  <polyline class="hair" points="239.4,138 272.3,157"/>
+  <polyline class="hair" points="234.2,141 267.1,160"/>
+  <polygon class="l" points="248,209 258.4,215 258.4,169 248,163"/>
+  <polygon class="r" points="352,161 258.4,215 258.4,169 352,115"/>
+  <polygon class="t" points="341.6,109 352,115 258.4,169 248,163"/>
+  <polygon class="l" points="244.6,163 258.4,171 258.4,167 244.6,159"/>
+  <polygon class="r" points="355.4,115 258.4,171 258.4,167 355.4,111"/>
+  <polygon class="t" points="341.6,103 355.4,111 258.4,167 244.6,159"/>
+  <polygon class="l" points="286.1,217 339.8,248 339.8,243 286.1,212"/>
+  <polygon class="r" points="409.1,208 339.8,248 339.8,243 409.1,203"/>
+  <polygon class="t" points="355.4,172 409.1,203 339.8,243 286.1,212"/>
+  <polygon class="l" points="293.1,212 339.8,239 339.8,236 293.1,209"/>
+  <polygon class="r" points="400.5,204 339.8,239 339.8,236 400.5,201"/>
+  <polygon class="t" points="353.7,174 400.5,201 339.8,236 293.1,209"/>
+  <polygon class="l" points="362.4,186 384.9,199 384.9,193 362.4,180"/>
+  <polygon class="r" points="393.5,194 384.9,199 384.9,193 393.5,188"/>
+  <polygon class="t" points="371,175 393.5,188 384.9,193 362.4,180"/>
+  <polygon class="bezel" points="363.2,191.5 370.1,195.5 363.2,199.5 370.1,203.5 363.2,207.5 356.3,203.5 349.4,207.5 342.4,203.5 349.4,199.5 342.4,195.5 349.4,191.5 356.3,195.5"/>
+  <polyline class="hair" points="320.8,201 353.7,220"/>
+  <polyline class="hair" points="313.9,205 346.8,224"/>
+  <polyline class="hair" points="306.9,209 339.8,228"/>
+</svg>

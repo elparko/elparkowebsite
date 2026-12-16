@@ -121,7 +121,7 @@ function Layout({ slug, page, children }) {
           {AREAS[page.area]}
           {' · '}{page.status.replace('-', ' ')}
           <br />
-          by Parker
+          {page.by || 'by Parker'}
           <br />
           created {formatDate(page.created)} · updated {formatDate(page.updated)}
         </p>

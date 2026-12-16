@@ -3,6 +3,7 @@ import styles from '@/styles/Writing.module.css';
 
 const READ = [
   { year: 2026, books: [
+    { title: 'Red Rising', author: 'Pierce Brown', note: 'Read it in 48 hours. Awesome book.' },
     { title: 'A Psalm for the Wild-Built', author: 'Becky Chambers', note: 'Nice and whimsical. I enjoyed it, but I\'m not sure I have the desire to read the second one.' },
     { title: 'To Be Taught, If Fortunate', author: 'Becky Chambers', note: 'Existential and interstellar. Pretty sad, and I really enjoy melancholy books.' },
     { title: 'Klara and the Sun', author: 'Kazuo Ishiguro', note: 'Beautiful and profound. I think they\'re going to butcher the movie.' },

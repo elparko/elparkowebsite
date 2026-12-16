@@ -269,6 +269,22 @@
   opacity: 0.6;
 }
 
+.piece {
+  margin-top: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.pieceDate {
+  font-size: 0.85rem;
+  opacity: 0.6;
+  margin-bottom: 0.6rem;
+}
+
+.poem {
+  margin: 0;
+  white-space: pre-line;
+}
+
 .drawing {
   display: block;
   height: 240px;
