@@ -1,6 +1,6 @@
 import WritingLayout from '../components/WritingLayout';
 
-export default function TheRightRoleForClinicalAi() {
+export default function TheAiDoctorIsTheWrongGoal() {
   return (
     <WritingLayout>
       <p style={{marginBottom: '20px'}}>
