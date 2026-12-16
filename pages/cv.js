@@ -9,7 +9,6 @@ const SECTIONS = [
       ['2026–', <>Building <Link href="/smile-msi">SMILE-MSI</Link>, an open-source visual analysis tool for MALDI mass spectrometry imaging, with the Garcia Lab at Vanderbilt University Medical Center (VUMC). Validated against a parallel SCiLS Lab analysis. Used in a facial nerve palsy project on human nerve samples collected across institutions.</>],
       ['2026–', <>AI in facial reconstruction and rhinoplasty planning, VUMC Department of Otolaryngology: whether data can augment surgical planning.</>],
       ['2026–', <>Discharge disposition after free flap reconstruction for head and neck cancer, using Epic Cosmos data.</>],
-      ['2026–', <>&ldquo;What Survivors Find Online&rdquo;: the readability, quality, and sources of web information on late effects of head and neck cancer.</>],
       ['2025–', <><Link href="/crswnp-keto-research">Diet and chronic rhinosinusitis</Link> in a mouse model, Rom Lab, LSU Health Shreveport. AΩA Carolyn L. Kuckein Research Fellow.</>],
       ['2026–', <>Founder of <Link href="/pereste-health">Pereste Health</Link>, building AI tools that explain health information at the reader's literacy level.</>],
       ['2026–', <><Link href="/tools">Tools for myself</Link>: a <Link href="/mirror">mirror</Link> display, a <Link href="/voice-assistant">voice assistant</Link>, and <a href="https://github.com/elparko/fa-reader">fa-reader</a>, a Mac app for annotating First Aid.</>],
@@ -36,6 +35,7 @@ const SECTIONS = [
   {
     heading: 'Past work',
     rows: [
+      ['2026', <>&ldquo;What Survivors Find Online&rdquo;: the readability, quality, and sources of web information on late effects of head and neck cancer.</>],
       ['2023–2025', <>Dermatology tech, Mohs surgery, Franklin Dermatology Group.</>],
       ['2021–2023', <>Beckman Scholar, Benavente Lab, UC Irvine.</>],
       ['2017–2018', <>Research assistant, Zhao Lab, LSU Health Sciences Center Shreveport.</>],
